@@ -1,4 +1,4 @@
-# D2 Survivors：地獄揪團（Hell Party）
+# D2 Survivors：地獄派對（Hell Party）
 
 **非官方衍生版，改自 [framara](https://github.com/framara) 的 [D2 Survivors](https://github.com/d2-survivors-community/d2-survivors)。不是原作者製作、經營或認可的版本。**
 
