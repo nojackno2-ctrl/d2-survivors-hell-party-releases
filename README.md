@@ -18,24 +18,26 @@
 
 | 內容 | 說明 |
 |---|---|
-| **單人遊戲** | 存檔在自己的電腦，可帶 AI 隊友 |
-| **區網與 IP 直連** | 和朋友一起玩，附聊天與交易；多人遊戲只有真人，沒有 AI 隊友 |
+| **單人遊戲** | 存檔在自己的電腦，可帶 AI 隊友，可匯入原版的存檔 |
 | **頭目連戰** | 在世界之石大殿，每波同時上場 10 隻頭目 |
 | **無盡模式** | 每 60 秒一波，怪物越來越強，直到陣亡或離開 |
 | **每日任務** | 每天三題，完成後回營地找阿卡拉領獎 |
-| **巔峰等級** | 滿 99 級後繼續成長，全角色共用，還能強化技能 |
+| **巔峰等級** | 滿 99 級後繼續成長，全角色共用 |
 | **衣櫃** | 更換裝備外觀，不影響數值 |
 | **拔除珠寶** | 在鐵匠把鑲好的珠寶拿回來（符文之語除外） |
 | **自動喝水與死因分析** | 自動使用藥水，陣亡後說明原因 |
 | **更換營地** | 五個章節的城鎮都能當營地 |
 | **介面調整** | 文字大小、技能冷卻、FPS、裝備總計等 |
+| **咒符頁放大** | 咒符頁的長寬各兩倍 |
+| **新的平衡規則** | 技能最高 99 級、恐懼天梯 100 層、抗性可到 100%（強敵有破免） |
+| **語言** | 繁體中文、英文、日文、韓文 |
 
-線上伺服器與高畫質畫面不在第一次公開的範圍，之後再說。
+區網與 IP 直連（和朋友一起玩，附聊天與交易）、線上伺服器與高畫質畫面不在第一次公開的範圍，之後再做。
 
 ### 需要什麼
 
 - Windows 電腦
-- 你自己的《暗黑破壞神 II》與《毀滅之王》，或《暗黑破壞神 II：獄火重生》。這裡**不含任何暴雪的檔案**，遊戲會讀取你電腦上的那一份
+- 你自己的《暗黑破壞神 II：獄火重生》（Diablo II: Resurrected），不支援傳統版。這裡**不含任何暴雪的檔案**，遊戲會讀取你電腦上的那一份
 
 免費、不營利、不收贊助、沒有廣告。
 
@@ -55,24 +57,26 @@ The whole game is being rewritten in Rust as a Windows desktop program, with mul
 
 | Feature | What it is |
 |---|---|
-| **Single player** | Saves stay on your own computer; AI companions can join you |
-| **LAN and direct IP** | Play with friends, with chat and trading. Multiplayer is for real players only, without AI companions |
+| **Single player** | Saves stay on your own computer; AI companions can join you, and saves from the original game can be imported |
 | **Boss Rush** | Ten bosses at once in every wave, in the Worldstone Chamber |
 | **Endless Mode** | A new wave every 60 seconds, stronger each time, until you die or leave |
 | **Daily Quests** | Three a day; collect the reward from Akara in camp |
-| **Paragon Levels** | Keep growing after level 99, shared by all your heroes, with skill upgrades |
+| **Paragon Levels** | Keep growing after level 99, shared by all your heroes |
 | **Wardrobe** | Change how your gear looks without changing its stats |
 | **Jewel removal** | Get socketed jewels back at the smith (not from runewords) |
 | **Auto potions and death report** | Potions used for you, and an explanation when you die |
 | **Choice of camp** | Use the town of any of the five acts as your camp |
 | **Interface options** | Text size, skill cooldowns, FPS, gear totals and more |
+| **Bigger charm page** | Twice as wide and twice as tall |
+| **New balance rules** | Skills go up to level 99, the terror ladder has 100 tiers, and resistances can reach 100% (strong enemies can break immunity) |
+| **Languages** | Traditional Chinese, English, Japanese and Korean |
 
-Online servers and high-definition graphics are not part of the first release.
+LAN and direct IP play (with friends, including chat and trading), online servers and high-definition graphics are not part of the first release; they come later.
 
 ### What you need
 
 - A Windows PC
-- Your own copy of Diablo II with Lord of Destruction, or Diablo II: Resurrected. **No Blizzard files are included**; the game reads the copy on your computer
+- Your own copy of Diablo II: Resurrected (classic Diablo II is not supported). **No Blizzard files are included**; the game reads the copy on your computer
 
 Free and non-commercial, with no donations and no ads.
 
