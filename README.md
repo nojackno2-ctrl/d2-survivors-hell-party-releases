@@ -19,10 +19,10 @@
 | 內容 | 說明 |
 |---|---|
 | **單人遊戲** | 存檔在自己的電腦，可帶 AI 隊友，可匯入原版的存檔 |
-| **頭目連戰** | 在世界之石大殿，每波同時上場 10 隻頭目 |
-| **無盡模式** | 每 60 秒一波，怪物越來越強，直到陣亡或離開 |
-| **每日任務** | 每天三題，完成後回營地找阿卡拉領獎 |
-| **巔峰等級** | 滿 99 級後繼續成長，全角色共用 |
+| **頭目連戰** | 打倒地獄巴爾後開放；在世界之石大殿，每波同時上場 10 隻頭目 |
+| **無盡模式** | 打倒地獄巴爾後開放；每 60 秒一波，怪物越來越強，直到陣亡或離開 |
+| **每日任務** | 打倒地獄巴爾後開放；每天三題，完成後回營地找阿卡拉領獎 |
+| **巔峰等級** | 打倒地獄巴爾後，滿 99 級繼續成長，全角色共用 |
 | **衣櫃** | 更換裝備外觀，不影響數值 |
 | **拔除珠寶** | 在鐵匠把鑲好的珠寶拿回來（符文之語除外） |
 | **自動喝水與死因分析** | 自動使用藥水，陣亡後說明原因 |
@@ -33,6 +33,18 @@
 | **語言** | 繁體中文、英文、日文、韓文 |
 
 區網與 IP 直連（和朋友一起玩，附聊天與交易）、線上伺服器與高畫質畫面不在第一次公開的範圍，之後再做。
+
+### 為什麼改寫成 Rust
+
+- **快**：遊戲分成多個執行緒同時運作，畫面交給 GPU 繪製，大量怪物同時上場也能保持順暢。
+- **穩**：Rust 在編譯時就擋掉許多常見的記憶體錯誤，當機與漏洞比較少。
+- **可驗證**：遊戲的核心規則（升級、過關、抗性等）用 Lean 寫成可以證明正確的模型，而不是只靠測試。
+
+### 防作弊
+
+- **單機版不做反作弊**：存檔與設定放在你自己的電腦上，你可以自由玩。存檔只檢查格式與範圍，不會因為改過就拒絕讀取。
+- **不提供外掛介面**：遊戲沒有開放給第三方注入程式碼或自動操作的入口。
+- **線上版會從嚴**：上線時，戰鬥與掉落由伺服器計算，交易前雙方都要驗證裝備，改過的裝備不能交易。線上功能不在第一次公開的範圍，之後再做。
 
 ### 需要什麼
 
@@ -58,10 +70,10 @@ The whole game is being rewritten in Rust as a Windows desktop program, with mul
 | Feature | What it is |
 |---|---|
 | **Single player** | Saves stay on your own computer; AI companions can join you, and saves from the original game can be imported |
-| **Boss Rush** | Ten bosses at once in every wave, in the Worldstone Chamber |
-| **Endless Mode** | A new wave every 60 seconds, stronger each time, until you die or leave |
-| **Daily Quests** | Three a day; collect the reward from Akara in camp |
-| **Paragon Levels** | Keep growing after level 99, shared by all your heroes |
+| **Boss Rush** | Opens after Hell Baal; ten bosses at once in every wave, in the Worldstone Chamber |
+| **Endless Mode** | Opens after Hell Baal; a new wave every 60 seconds, stronger each time, until you die or leave |
+| **Daily Quests** | Opens after Hell Baal; three a day, collect the reward from Akara in camp |
+| **Paragon Levels** | After Hell Baal, keep growing past level 99, shared by all your heroes |
 | **Wardrobe** | Change how your gear looks without changing its stats |
 | **Jewel removal** | Get socketed jewels back at the smith (not from runewords) |
 | **Auto potions and death report** | Potions used for you, and an explanation when you die |
@@ -72,6 +84,18 @@ The whole game is being rewritten in Rust as a Windows desktop program, with mul
 | **Languages** | Traditional Chinese, English, Japanese and Korean |
 
 LAN and direct IP play (with friends, including chat and trading), online servers and high-definition graphics are not part of the first release; they come later.
+
+### Why it is rewritten in Rust
+
+- **Fast**: the game runs on several threads at once and draws with the GPU, so large waves stay smooth.
+- **Solid**: Rust rejects many common memory bugs at compile time, so there are fewer crashes and exploits.
+- **Verifiable**: core rules (leveling, clearing, resistances) are modeled in Lean, a language for proving things correct, not only tested.
+
+### Anti-cheating
+
+- **Single player has no anti-cheat**: saves and settings stay on your own computer, and you can play freely. Saves are only checked for format and range, so an edited save is not refused.
+- **No plugin interface**: the game does not open any entry point for third-party code injection or automation.
+- **Online will be strict**: when it arrives, combat and drops are calculated on the server, both sides verify gear before a trade, and modified gear cannot be traded. Online is not part of the first release and comes later.
 
 ### What you need
 
